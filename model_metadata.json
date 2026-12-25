@@ -1,0 +1,110 @@
+{
+  "final_model": "Ensemble (Voting)",
+  "best_individual": "SVM",
+  "feature_names": [
+    "age",
+    "trestbps",
+    "chol",
+    "thalch",
+    "oldpeak",
+    "ca",
+    "hr_reserve",
+    "cp_atypical angina",
+    "cp_non-anginal",
+    "cp_typical angina",
+    "restecg_normal",
+    "restecg_st-t abnormality",
+    "slope_flat",
+    "slope_upsloping",
+    "thal_normal",
+    "thal_reversable defect",
+    "sex_Male",
+    "dataset_Hungary",
+    "dataset_Switzerland",
+    "dataset_VA Long Beach",
+    "fbs_True",
+    "exang_True",
+    "age_group_middle",
+    "age_group_senior",
+    "age_group_elderly",
+    "bp_category_elevated",
+    "bp_category_high_s1",
+    "bp_category_high_s2",
+    "chol_category_borderline",
+    "chol_category_high"
+  ],
+  "results": [
+    {
+      "Model": "Logistic Regression",
+      "Accuracy": 0.8587,
+      "Precision": 0.8455,
+      "Recall": 0.9118,
+      "F1": 0.8774,
+      "AUC": 0.9139
+    },
+    {
+      "Model": "SVM",
+      "Accuracy": 0.8587,
+      "Precision": 0.8393,
+      "Recall": 0.9216,
+      "F1": 0.8785,
+      "AUC": 0.9223
+    },
+    {
+      "Model": "Random Forest",
+      "Accuracy": 0.8424,
+      "Precision": 0.8411,
+      "Recall": 0.8824,
+      "F1": 0.8612,
+      "AUC": 0.9167
+    },
+    {
+      "Model": "Gradient Boosting",
+      "Accuracy": 0.8533,
+      "Precision": 0.8571,
+      "Recall": 0.8824,
+      "F1": 0.8696,
+      "AUC": 0.9198
+    },
+    {
+      "Model": "Ensemble (Voting)",
+      "Accuracy": 0.8696,
+      "Precision": 0.8545,
+      "Recall": 0.9216,
+      "F1": 0.8868,
+      "AUC": 0.9279
+    }
+  ],
+  "train_size": 736,
+  "test_size": 184,
+  "n_features": 30,
+  "dataset_rows": 920,
+  "trained_at": "2026-11-25T20:39:08.175426",
+  "classification_report": {
+    "0": {
+      "precision": 0.8918918918918919,
+      "recall": 0.8048780487804879,
+      "f1-score": 0.8461538461538461,
+      "support": 82.0
+    },
+    "1": {
+      "precision": 0.8545454545454545,
+      "recall": 0.9215686274509803,
+      "f1-score": 0.8867924528301887,
+      "support": 102.0
+    },
+    "accuracy": 0.8695652173913043,
+    "macro avg": {
+      "precision": 0.8732186732186732,
+      "recall": 0.8632233381157342,
+      "f1-score": 0.8664731494920175,
+      "support": 184.0
+    },
+    "weighted avg": {
+      "precision": 0.8711889755368015,
+      "recall": 0.8695652173913043,
+      "f1-score": 0.8686817694200796,
+      "support": 184.0
+    }
+  }
+}

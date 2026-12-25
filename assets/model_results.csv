@@ -1,0 +1,6 @@
+Model,Accuracy,Precision,Recall,F1,AUC
+Logistic Regression,0.8587,0.8455,0.9118,0.8774,0.9139
+SVM,0.8587,0.8393,0.9216,0.8785,0.9223
+Random Forest,0.8424,0.8411,0.8824,0.8612,0.9167
+Gradient Boosting,0.8533,0.8571,0.8824,0.8696,0.9198
+Ensemble (Voting),0.8696,0.8545,0.9216,0.8868,0.9279
